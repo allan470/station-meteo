@@ -1,0 +1,4 @@
+﻿<Solution>
+  <Project Path="station météo/station météo.csproj" />
+  <Project Path="Etape1_Console/Etape1_Console.csproj" />
+</Solution>
